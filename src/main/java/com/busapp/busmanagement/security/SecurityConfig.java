@@ -25,7 +25,7 @@ public class SecurityConfig {
             .sessionManagement(session ->
                 session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/api/auth/**", "/api/buses/**", "/api/notifications/**", "/api/delays/**", "/api/attendance/**").permitAll()
+                .requestMatchers("/api/auth/**", "/api/buses/**", "/api/notifications/**", "/api/delays/**", "/api/attendance/**", "/api/admin/**").permitAll()
                 .anyRequest().authenticated()
             );
 
