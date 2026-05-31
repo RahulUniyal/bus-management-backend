@@ -2,7 +2,6 @@ package com.busapp.busmanagement.entity;
 
 import jakarta.persistence.*;
 import lombok.Data;
-import java.util.List;
 
 @Data
 @Entity
